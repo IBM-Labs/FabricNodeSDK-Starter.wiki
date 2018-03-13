@@ -29,7 +29,7 @@ Developers often have different preferences in the way they build applications. 
 
 ## Flow
 
-![Workflow](https://github.com/IBM/BuildingABlockchainApplicationOutsideofComposer/tree/master/images/Pattern1-Build-a network.png)
+![Workflow](https://github.com/IBM/CreatingandDeployingBlockchainNetworkUsingHyperlederFabricNodeSDK/blob/master/images/Pattern1-Build-a-network.png)
 
 * Issue a git clone https://github.com/IBM/BuildingABlockchainApplicationOutsideofComposer.git. 
 * Issue the command build.sh.  The Blockchain get created.
