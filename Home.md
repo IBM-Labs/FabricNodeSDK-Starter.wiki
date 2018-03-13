@@ -1,8 +1,7 @@
-Welcome to the BuildingABlockchainApplicationOutsideofComposer wiki!
+Welcome to the Creating and Deploying Blockchain Network using Hyperledger Fabric Node SDK wiki!
 
 # Short Name
-Alternative ways to Building and Deploying a Hyperledger Fabric Network 
-
+Creating and Deploying a Blockchain Network using Hyperledger Fabric Node SDK
 # Short Description
 Build a network using scripts
 
