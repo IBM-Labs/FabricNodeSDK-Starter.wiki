@@ -57,4 +57,4 @@ Developers often have different preferences in the way they build applications. 
 
 ## Blog post
 
-TBD
+I have successfully created and deployed several Hyperledger Fabric Application models using the Hyperledger Composer tooling.  Now, I am up for the challenge to try to do that by using the Hyperledger Fabric client SDK for Node.js.   I found out that there are two SDKs supported by the Hyperledger, Node and Python.  This pattern is the first in a series that will be created to help developers build an application that connects to an iOS application.  We will start simple by building and deploying the network and will work up to enhancing the Blockchain application scaling it and connecting it to the IoT Platform service to perform analytics processing.  Happy chaining!
