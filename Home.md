@@ -25,7 +25,7 @@ N/A
 TBD
 
 # Overview
-Developers often have different preferences in the way they prefer to build applications. Some like using a graphical user interface that steps them through the process of building applications and others like to  
+Developers often have different preferences in the way they build applications. Some like using a graphical user interface that steps them through the process of building applications and others like to do it via command line interface.  Hyperledger supports both methodologies and in this pattern, users will have the opportunity to learn how to begin the process of building a Hyperledger Blockchain application using the Hyperledger Fabric SDK API. The SDK supports Node and Python. This pattern will focus on the Node version.  <_can add this once we create the second pattern_: Once you complete this pattern, you can move onto learning how to use Couchdb as a statestore for storing the ledger>
 
 ## Flow
 
@@ -35,6 +35,7 @@ Developers often have different preferences in the way they prefer to build appl
 
 # Included Components
   * [Hyperledger Fabric V1.0](https://www.hyperledger.org/projects/fabric?cm_mc_uid=56476701007714999647300&cm_mc_sid_50200000=1501558767)
+  * Hyperledger Fabric SDK for node.js(https://fabric-sdk-node.github.io/)
   * [Go](https://golang.org/)
   * [Docker](https://www.docker.com/get-docker)
   * [Docker Compose](https://docs.docker.com/compose/overview/)
