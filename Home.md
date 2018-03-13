@@ -10,7 +10,7 @@ Emerging Tech - Blockchain
 
 # Introduction
 
-xxxxxx
+The Hyperledger Fabric SDK for Node.js is designed in an Object-Oriented programming style. Its modular construction enables application developers to plug in alternative implementations of key functions such as crypto suites, state persistence store, and logging utility.he It provides an easy to use API to interact with a Hyperledger Fabric blockchain from a Node.js application. It provides a set of APIs to register and enroll new network clients, to deploy new chaincodes to the network, and to interact with existing chaincodes through chaincode function invocations and queries. This first in the Building a Blockchain application using the SDK series will demonstrate how to create and deploy the network.
 
 # Authors
 - Ishan Gulhane
@@ -25,8 +25,7 @@ N/A
 TBD
 
 # Overview
-
-xxxxx
+Developers often have different preferences in the way they prefer to build applications. Some like using a graphical user interface that steps them through the process of building applications and others like to  
 
 ## Flow
 
