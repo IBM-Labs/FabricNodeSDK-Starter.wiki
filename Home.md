@@ -25,7 +25,7 @@ N/A
 TBD
 
 # Overview
-Developers often have different preferences in the way they build applications. Some like using a graphical user interface that steps them through the process of building applications and others like to do it via command line interface.  Hyperledger supports both methodologies and in this pattern, users will have the opportunity to learn how to begin the process of building a Hyperledger Blockchain application using the Hyperledger Fabric SDK API. The SDK supports Node and Python. This pattern will focus on the Node version.  <_can add this once we create the second pattern_: Once you complete this pattern, you can move onto learning how to use Couchdb as a statestore for storing the ledger>
+Developers often have different preferences in the way they build applications. Some like using a graphical user interface that steps them through the process of building applications and others like to do it via command line interface.  Hyperledger supports both methodologies and in this pattern, users will have the opportunity to learn how to begin the process of building a Hyperledger Blockchain application using the Hyperledger Fabric SDK API. The SDK supports Node and Python. This pattern will focus on the Node version. After you deploy the network, you will have created 2 certificate authorities, 2 peers, one orderer and 2 couchDBs to hold the ledgers.  <_can add this once we create the second pattern_: Once you complete this pattern, you can move onto learning how to use Couchdb as a statestore for storing the ledger>
 
 ## Flow
 
