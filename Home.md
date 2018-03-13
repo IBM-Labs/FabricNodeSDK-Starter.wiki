@@ -1,0 +1,61 @@
+Welcome to the BuildingABlockchainApplicationOutsideofComposer wiki!
+
+# Short Name
+Alternative ways to Building and Deploying a Hyperledger Fabric Network 
+
+# Short Description
+Build a network using scripts
+
+# Offering Type
+Emerging Tech - Blockchain
+
+# Introduction
+
+xxxxxx
+
+# Authors
+- Ishan Gulhane
+
+# Code
+- https://github.com/IBM/BuildingABlockchainApplicationOutsideofComposer/wiki/_new
+
+# Demo
+N/A
+
+# Video
+TBD
+
+# Overview
+
+xxxxx
+
+## Flow
+
+![Workflow](https://github.com/IBM/BuildingABlockchainApplicationOutsideofComposer/tree/master/images)
+* Issue a git clone https://github.com/IBM/BuildingABlockchainApplicationOutsideofComposer.git. 
+* Issue the command build.sh.  The Blockchain get created.
+
+# Included Components
+  * [Hyperledger Fabric V1.0](https://www.hyperledger.org/projects/fabric?cm_mc_uid=56476701007714999647300&cm_mc_sid_50200000=1501558767)
+  * [Go](https://golang.org/)
+  * [Docker](https://www.docker.com/get-docker)
+  * [Docker Compose](https://docs.docker.com/compose/overview/)
+
+# Technology
+
+* [Blockchain](https://developer.ibm.com/code/technologies/blockchain/)
+* [Hyperledger Fabric V1.0](https://www.hyperledger.org/projects/fabric?cm_mc_uid=56476701007714999647300&cm_mc_sid_50200000=1501558767)
+
+# Links
+
+* [Hyperledger Fabric](https://www.ibm.com/blogs/blockchain/category/blockchain-developers/hyperledger-fabric/)
+* [Accelerating time to value](https://www.ibm.com/blogs/insights-on-business/government/fabric-composer-accelerating-blockchain-time-value/)
+* [Create a To-do list using Hyperledger Fabric V1.0](https://developer.ibm.com/code/journey/create-a-to-do-list-app-using-blockchain/)
+* [Deploy an Asset Transfer App on Hyperledger Fabric V1.0](https://developer.ibm.com/code/journey/deploy-an-asset-transfer-app-using-blockchain/)
+* [Decentralized energy with Hyperledger Composer](https://developer.ibm.com/code/journey/decentralized-energy-hyperledger-composer/)
+* [Create your first Blockchain network using Hyperledger Composer](https://developer.ibm.com/code/journey/build-a-blockchain-network/)
+* [Integrate your Blockchain with anything using Hyperledger Composer and NodeRed](https://medium.com/@CazChurchUk/integrate-your-blockchain-with-anything-using-hyperledger-composer-and-nodered-4226676f7e54)
+
+## Blog post
+
+TBD
