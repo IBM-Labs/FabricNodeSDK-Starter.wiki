@@ -35,7 +35,7 @@ Developers often have different preferences in the way they build applications. 
 
 # Included Components
   * [Hyperledger Fabric V1.0](https://www.hyperledger.org/projects/fabric?cm_mc_uid=56476701007714999647300&cm_mc_sid_50200000=1501558767)
-  * Hyperledger Fabric SDK for node.js(https://fabric-sdk-node.github.io/)
+  * [Hyperledger Fabric SDK for node.js](https://fabric-sdk-node.github.io/)
   * [Go](https://golang.org/)
   * [Docker](https://www.docker.com/get-docker)
   * [Docker Compose](https://docs.docker.com/compose/overview/)
